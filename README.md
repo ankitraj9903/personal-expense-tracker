@@ -21,4 +21,3 @@ npm test
 ```
 
 The tests cover input validation, adding, deleting, category filtering, sorting, and summary calculations.
-
